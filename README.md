@@ -40,6 +40,65 @@ python3 scripts/trim.py in.mp3 trimmed.wav -50 0.3 0.22
 - `ffmpeg` (with `libmp3lame`)
 - Python 3 with `numpy` (for `scripts/trim.py`)
 
+## Install
+
+One command, for Claude Code, Antigravity, Gemini CLI and other
+agents that read the open Agent Skills format:
+
+```bash
+npx skills add rklghhfg-bot/voice-cleanup-skill
+```
+
+### Claude
+
+Claude Code (personal, all projects):
+
+```bash
+git clone https://github.com/rklghhfg-bot/voice-cleanup-skill.git ~/.claude/skills/voice-cleanup-skill
+```
+
+Or inside one project: clone into `.claude/skills/voice-cleanup-skill` instead.
+Then type `/skills` in Claude Code to check it loaded.
+
+Claude app (claude.ai / desktop): download this repo as a ZIP
+(**Code → Download ZIP** on GitHub), then in Claude go to
+**Customize → Skills → + → Create skill → Upload a skill** and
+upload the ZIP (code execution must be on in
+**Settings → Capabilities**).
+
+### Google Antigravity
+
+Workspace (this project only):
+
+```bash
+git clone https://github.com/rklghhfg-bot/voice-cleanup-skill.git .agents/skills/voice-cleanup-skill
+```
+
+Global (all projects):
+
+```bash
+git clone https://github.com/rklghhfg-bot/voice-cleanup-skill.git ~/.gemini/config/skills/voice-cleanup-skill
+```
+
+Then invoke it with `/voice-cleanup-skill` or just describe the task and
+Antigravity picks it up.
+
+### Gemini
+
+Gemini CLI:
+
+```bash
+gemini skills install https://github.com/rklghhfg-bot/voice-cleanup-skill.git
+```
+
+Then run `/skills reload` and `/skills list` inside Gemini CLI to
+confirm it loaded. Add `--scope workspace` to install for the
+current project only.
+
+Gemini app / AI Studio chat: download this repo as a ZIP
+(**Code → Download ZIP** on GitHub), upload the ZIP in the chat and
+say "skill attached", then describe your task.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
