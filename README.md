@@ -46,7 +46,7 @@ One command, for Claude Code, Antigravity, Gemini CLI and other
 agents that read the open Agent Skills format:
 
 ```bash
-npx skills add rklghhfg-bot/voice-cleanup-skill
+npx skills add jit286/voice-cleanup-skill
 ```
 
 ### Claude
@@ -54,7 +54,7 @@ npx skills add rklghhfg-bot/voice-cleanup-skill
 Claude Code (personal, all projects):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/voice-cleanup-skill.git ~/.claude/skills/voice-cleanup-skill
+git clone https://github.com/jit286/voice-cleanup-skill.git ~/.claude/skills/voice-cleanup-skill
 ```
 
 Or inside one project: clone into `.claude/skills/voice-cleanup-skill` instead.
@@ -71,13 +71,13 @@ upload the ZIP (code execution must be on in
 Workspace (this project only):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/voice-cleanup-skill.git .agents/skills/voice-cleanup-skill
+git clone https://github.com/jit286/voice-cleanup-skill.git .agents/skills/voice-cleanup-skill
 ```
 
 Global (all projects):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/voice-cleanup-skill.git ~/.gemini/config/skills/voice-cleanup-skill
+git clone https://github.com/jit286/voice-cleanup-skill.git ~/.gemini/config/skills/voice-cleanup-skill
 ```
 
 Then invoke it with `/voice-cleanup-skill` or just describe the task and
@@ -88,7 +88,7 @@ Antigravity picks it up.
 Gemini CLI:
 
 ```bash
-gemini skills install https://github.com/rklghhfg-bot/voice-cleanup-skill.git
+gemini skills install https://github.com/jit286/voice-cleanup-skill.git
 ```
 
 Then run `/skills reload` and `/skills list` inside Gemini CLI to
